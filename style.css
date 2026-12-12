@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&display=swap');
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: radial-gradient(#1d1645, #07060f);
+  font-family: Inter, sans-serif;
+  color: #fff;
+}
+
+.card {
+  width: min(700px, 90vw);
+  padding: 48px 56px 170px;
+  border-radius: 34px;
+  background: #16132b;
+  box-shadow: 0 0 0 2px #2c2752, 0 30px 80px #0008;
+  text-align: center;
+}
+
+.emoji { font-size: 96px; }
+h1 { margin: 8px 0 10px; font-size: 56px; }
+p { margin: 0 0 22px; color: #a9a3d6; font-size: 30px; }
+#count { display: block; margin-bottom: 30px; color: #9d96d8; font-size: 30px; font-weight: 700; }
+
+button {
+  font: 700 36px Inter, sans-serif;
+  border: 0;
+  border-radius: 20px;
+  padding: 26px 44px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+#stay {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  background: #22c55e;
+  color: #052e14;
+  box-shadow: 0 0 40px #22c55e88;
+  transition: transform .5s;
+}
+
+.cancel {
+  position: fixed;
+  z-index: 3;
+  background: #3b3566;
+  color: #ddd9ff;
+  transition: left .25s, top .25s, transform .25s, opacity .3s;
+}
+
+#done {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  background: #22c55e;
+  color: #052e14;
+  animation: pop .4s;
+}
+#done[hidden] { display: none; }
+#done b { font-size: 180px; }
+#done h2 { margin: 10px 0; font-size: 84px; }
+#done p { color: #0b4d24; font-size: 44px; font-weight: 700; }
+
+@keyframes pop { from { transform: scale(.6); opacity: 0; } }
